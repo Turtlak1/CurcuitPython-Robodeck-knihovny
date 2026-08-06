@@ -1,0 +1,8 @@
+.Trash-1000
+.Trashes
+.metadata_never_index
+boot_out.txt
+sd
+__pycache__
+.fseventsd
+settings.toml
