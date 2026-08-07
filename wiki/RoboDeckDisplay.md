@@ -23,7 +23,7 @@ display = RoboDeckDisplay(brightness=127, rotation=1)
 
 * `draw_pixel(x, y, color)` – Vykreslí pixel na daných souřadnicích se započtením jasu a rotace.
 * `draw_rect(x, y, width, height, color, fill=False)` – Vykreslí obdélník (vyplněný nebo pouze obrys).
-* `draw_circle(cx, cy, radius, color, fill=False)` – Vykreslí kruh pomocí Bresenhamova algoritmu.
+* `draw_circle(cx, cy, radius, color, fill=False)` – Vykreslí kruh pomocí [Bresenhamova algoritmu](https://www.geeksforgeeks.org/c/bresenhams-circle-drawing-algorithm/).
 
 ## Vykreslování textu
 
