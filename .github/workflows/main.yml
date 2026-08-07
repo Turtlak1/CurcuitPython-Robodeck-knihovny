@@ -1,0 +1,22 @@
+name: Synchronizace složky Wiki
+
+on:
+  push:
+    branches:
+      - main
+    paths:
+      - 'wiki/**' # Spustí se při změně ve složce wiki/
+  workflow_dispatch: # Přidává tlačítko pro ruční spuštění v záložce Actions
+
+jobs:
+  sync-wiki:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Clone repozitáře
+        uses: actions/checkout@v4
+
+      - name: Synchronizace do GitHub Wiki
+        uses: AndrewKeepCoding/github-wiki-action@v1.1.1
+        with:
+          path: 'wiki'
+          token: ${{ secrets.GITHUB_TOKEN }}
