@@ -6,7 +6,11 @@ on:
       - main
     paths:
       - 'wiki/**' # Spustí se při změně ve složce wiki/
-  workflow_dispatch: # Přidává tlačítko pro ruční spuštění v záložce Actions
+  workflow_dispatch: # Tlačítko pro ruční spuštění v záložce Actions
+
+# Nutné povolení, aby mohl vestavěný token zapisovat do vaší Wiki
+permissions:
+  contents: write
 
 jobs:
   sync-wiki:
@@ -16,7 +20,7 @@ jobs:
         uses: actions/checkout@v4
 
       - name: Synchronizace do GitHub Wiki
-        uses: AndrewKeepCoding/github-wiki-action@v1.1.1
+        uses: Andrew-Chen-Wang/github-wiki-action@v4
         with:
           path: 'wiki'
           token: ${{ secrets.GITHUB_TOKEN }}
